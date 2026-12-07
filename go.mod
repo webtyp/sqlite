@@ -6,7 +6,7 @@ require (
 	modernc.org/sqlite v1.54.0
 	webtyp.com/ddl v0.0.62
 	webtyp.com/fmt v1.0.3
-	webtyp.com/model v0.2.30
+	webtyp.com/model v0.2.31
 	webtyp.com/sqlt v0.0.21
 	webtyp.com/storage v0.2.9
 )
