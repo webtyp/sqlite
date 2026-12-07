@@ -8,7 +8,7 @@ require (
 	webtyp.com/fmt v1.0.3
 	webtyp.com/model v0.2.30
 	webtyp.com/sqlt v0.0.21
-	webtyp.com/storage v0.2.8
+	webtyp.com/storage v0.2.9
 )
 
 require (
