@@ -4,11 +4,11 @@ go 1.26.8
 
 require (
 	modernc.org/sqlite v1.54.0
-	webtyp.com/ddl v0.0.68
+	webtyp.com/ddl v0.0.69
 	webtyp.com/fmt v1.0.3
-	webtyp.com/model v0.2.36
-	webtyp.com/sqlt v0.0.35
-	webtyp.com/storage v0.2.16
+	webtyp.com/model v0.2.38
+	webtyp.com/sqlt v0.0.36
+	webtyp.com/storage v0.2.17
 )
 
 require (
