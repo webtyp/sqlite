@@ -4,11 +4,11 @@ go 1.26.8
 
 require (
 	modernc.org/sqlite v1.54.0
-	webtyp.com/ddl v0.0.71
+	webtyp.com/ddl v0.0.72
 	webtyp.com/fmt v1.0.6
-	webtyp.com/model v0.3.0
-	webtyp.com/sqlt v0.1.1
-	webtyp.com/storage v0.3.1
+	webtyp.com/model v0.3.3
+	webtyp.com/sqlt v0.1.2
+	webtyp.com/storage v0.3.2
 )
 
 require (
@@ -22,9 +22,9 @@ require (
 	modernc.org/libc v1.74.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.11.0 // indirect
-	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/context v0.0.25 // indirect
-	webtyp.com/js v0.1.15 // indirect
-	webtyp.com/lang v0.1.31 // indirect
-	webtyp.com/time v0.7.2 // indirect
+	webtyp.com/calendar v0.1.2 // indirect
+	webtyp.com/context v0.0.26 // indirect
+	webtyp.com/js v0.1.16 // indirect
+	webtyp.com/lang v0.1.32 // indirect
+	webtyp.com/time v0.7.3 // indirect
 )
